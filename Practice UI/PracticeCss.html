@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            display: flex;
+            gap: 100px;
+        }
+        .myDiv{
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            margin: 40px;
+        }
+        .myDiv1{
+            width: 150px;
+            height: 150px;
+            border: 2px solid lightgreen;
+            transform: rotate(45deg);
+            margin: 40px;
+        }
+
+        .innerDiv{
+            background-color: aqua;
+            width: 100%;
+            height: 100%;
+            transform: translate(50px,30px);
+
+        }
+        .rotate{
+            background-color: lightgreen;
+            width: 100%;
+            height: 100%;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="myDiv">
+        <div class="innerDiv"></div>
+    </div>
+    <div class="myDiv1">
+        <div class="rotate"></div>
+    </div>
+    </div>
+</body>
+</html>
